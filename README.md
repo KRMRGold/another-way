@@ -1,3 +1,9 @@
+# Another Way
+
+A living philosophical inquiry into creation, causality, transformation, and human freedom. It explores how observation, acceptance, compassion, and reflective practice can inform everyday life.
+
+**Explore the document:** Start with “A few things to remember,” then follow the longer inquiry and its references. The research and reflections are provisional; the AI-assisted development note below explains the method and limitations.
+
 
 ### The continuous cycle of creation, causality, and transformation
 
